@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6C63FF"/>
+      <stop offset="100%" style="stop-color:#8B85FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="44" fill="url(#g)"/>
+  <circle cx="152" cy="44" r="50" fill="rgba(255,255,255,0.07)"/>
+  <text x="96" y="130" font-family="system-ui,-apple-system,sans-serif" font-size="96"
+        font-weight="800" text-anchor="middle" fill="white">₽</text>
+</svg>
